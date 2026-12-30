@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Kosmic Ball</title><link rel="canonical" href="https://kosmicball.serastudio.fr/"><meta name="viewport" content="width=device-width,initial-scale=1"><style>html{background:#0d1c3c}a{color:#fff}</style>
+<!-- The game has moved. This page takes the player there with their progress, which this browser kept for the old address only. -->
+<script>
+var TO = 'https://kosmicball.serastudio.fr/', s = {}, n = 0;
+try { for (var i = 0; i < localStorage.length; i++) { var k = localStorage.key(i); if (/^ball-void-/.test(k)) { s[k] = localStorage.getItem(k); n++; } } } catch (e) { /* no progress to take along */ }
+var go = TO + location.search; try { if (n) go = TO + 'from' + location.search + '#' + btoa(JSON.stringify(s)); } catch (e) { /* the plain address */ }
+location.replace(go);
+</script><noscript><meta http-equiv="refresh" content="0;url=https://kosmicball.serastudio.fr/"></noscript></head><body><a href="https://kosmicball.serastudio.fr/">Kosmic Ball</a></body></html>
